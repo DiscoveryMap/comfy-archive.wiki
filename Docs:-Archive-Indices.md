@@ -1,11 +1,11 @@
 ## Archive Indices
 
-Archive Indices define a grouping of pages which will be ordered chronologically and contain both chronological and categorical archives. Each Archive Index contains the following:
+Archive Indices define a grouping of pages which will be ordered chronologically and contain both chronological and categorical archives. Each Archive Index has the following settings & options:
 
-* Label
-* Page
-* Datetime fragment
-* Force render page
+* [Label](#label)
+* [Page](#page)
+* [Datetime fragment](#datetime-fragment)
+* [Force render page](#force-render-page)
 
 ### Label
 
