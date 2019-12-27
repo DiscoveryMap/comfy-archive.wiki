@@ -1,0 +1,3 @@
+Pages rendered by ComfyArchive have access to `@cms_index`, `@year`, `@month`, and `@category` instance variables.
+
+The only ways that these are really accessible is if one were to set an Archive Index to force render page (see [Archive Indices](//github.com/DiscoveryMap/comfy-archive/wiki/Docs:-Archive-Indices)), then have the layout for the page render a partial. The instance variables are accessible within the partial.
