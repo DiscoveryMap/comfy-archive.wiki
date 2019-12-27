@@ -4,7 +4,7 @@ ComfyArchive is an unofficial plugin module for the [Comfortable Mexican Sofa](h
 
 ## Getting Started
 
-* Installation & Setup
+* [Installation & Setup](//github.com/DiscoveryMap/comfy-archive/wiki/Docs:-Installation-and-Setup)
 
 ## Managing Content
 
