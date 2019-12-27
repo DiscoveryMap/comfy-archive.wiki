@@ -42,7 +42,7 @@ Make sure that everything looks okay by running `rails routes` and confirming th
 
 Choose or create a page which will act as the index for your new archive section (you can add more later) and contains or will contain multiple child pages which will serve as the archived article content. This cannot be the root page due to limitations in Rails routing.
 
-Edit the layout for the child pages of the aforementioned index page and add a new `datetime` tag and name it appropriately, e.g. "publish_date". This will be used to order and group the child pages chronologically.
+Edit the layout for the child pages of the aforementioned index page and add a new [`datetime` tag](https://github.com/comfy/comfortable-mexican-sofa/wiki/Docs:-Content-Tags#date-and-datetime) and name it appropriately, e.g. "publish_date". This will be used to order and group the child pages chronologically.
 
 Click the "Archives" link in the sidebar of CMS's admin interface and create a new Archive Index. For the new Archive Index, enter a unique label (e.g. "News"), select the aforementioned index page, and enter the name of the aforementioned `datetime` tag/fragment (e.g. "publish_date"). Click "Create Index".
 
