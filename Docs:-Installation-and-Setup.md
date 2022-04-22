@@ -38,7 +38,7 @@ comfy_route :cms
 
 Make sure that everything looks okay by running `rails routes` and confirming that `comfy_cms_render_page` appears last. See [Comfortable Mexican Sofa's Installation and Setup](https://github.com/comfy/comfortable-mexican-sofa/wiki/Docs:-Installation-and-Setup) documentation for further details.
 
-Optionally, you may create a `config/initializers/comfy_archive.rb` file to override default configuration options.
+Optionally, you may create a `config/initializers/comfy_archive.rb` file to override default [configuration options](//github.com/DiscoveryMap/comfy-archive/wiki/Docs:-Configuration-Options).
 
 ## Setup
 
