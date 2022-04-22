@@ -38,6 +38,8 @@ comfy_route :cms
 
 Make sure that everything looks okay by running `rails routes` and confirming that `comfy_cms_render_page` appears last. See [Comfortable Mexican Sofa's Installation and Setup](https://github.com/comfy/comfortable-mexican-sofa/wiki/Docs:-Installation-and-Setup) documentation for further details.
 
+Optionally, you may create a `config/initializers/comfy_archive.rb` file to override default configuration options.
+
 ## Setup
 
 Choose or create a page which will act as the index for your new archive section (you can add more later) and contains or will contain multiple child pages which will serve as the archived article content. This cannot be the root page due to limitations in Rails routing.
