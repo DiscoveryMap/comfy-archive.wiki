@@ -11,3 +11,4 @@ ComfyArchive is an unofficial plugin module for the [Comfortable Mexican Sofa](h
 
 * [Archive Indices](//github.com/DiscoveryMap/comfy-archive/wiki/Docs:-Archive-Indices)
 * [Instance Variables](//github.com/DiscoveryMap/comfy-archive/wiki/Docs:-Instance-Variables)
+* [View Helper Methods](//github.com/DiscoveryMap/comfy-archive/wiki/Docs:-View-Helper-Methods)
